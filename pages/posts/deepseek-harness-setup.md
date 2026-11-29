@@ -48,7 +48,7 @@ dsh plugin --profile desktop add <插件名>
 ```
 
 > [!WARNING] 最容易踩的坑
-> 如果你照着 CLI 的教程直接执行 `dsh plugin install xxx`，插件会装到默认 profile 里，Desktop 客户端那边大概率找不到。装完发现「没生效」，先检查是不是漏了 `--profile desktop`。
+> 如果你照着 CLI 的教程直接执行 `dsh plugin add xxx`，插件会装到默认 profile 里，Desktop 客户端那边大概率找不到。装完发现「没生效」，先检查是不是漏了 `--profile desktop`。
 
 # 插件
 
