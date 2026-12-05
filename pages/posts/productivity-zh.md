@@ -11,14 +11,20 @@ art: dots
 > [!NOTE] 笔记
 > 待更新。
 
+# 软件
+
 ## 综合工具
 
-- [DeepSeek Harness](https://www.deepseek.com/en/harness) - AI Agent，包含插件系统。
+- [DeepSeek Harness](https://www.deepseek.com/en/harness) - AI Agent，包含插件系统。安装与配置见：[DeepSeek Harness 基础配置](/posts/deepseek-harness-setup)。
 - [Rayburst](https://github.com/AnInsomniacy/rayburst) - Aria2 Next 下载引擎，Motrix 的替代品。
-- [Raycast](https://www.raycast.com/) - 多功能工具，包含剪贴板历史、全局搜索，并支持扩展。
-- [Tinycast](https://github.com/abue-ammar/tinycast) - 开源的 Raycast 替代品，仅支持 macOS。
+- [Raycast](https://www.raycast.com/) - 多功能工具，包含剪贴板历史、全局搜索，并支持扩展。扩展推荐见：[Raycast 扩展](#raycast-扩展)
+- [Tinycast](https://github.com/abue-ammar/tinycast) - 开源的 Raycast 替代品，仅支持 macOS。Tinycast 可以直接使用 Raycast 扩展：[Raycast 扩展](#raycast-扩展)
 - [capcap](https://github.com/realskyrin/capcap) - 仅支持 macOS 的开源截图工具，支持滚动截图（长图）。
 - [Atoll](https://github.com/Ebullioscopic/Atoll) - 为 macOS 提供灵动岛（比首批 PROLED XDR 设备还早的设备可以安装）。
+
+### Raycast 扩展
+
+- [GitHub](https://www.raycast.com/raycast/github) - GitHub 扩展，可快速搜索仓库、查看 issue、pull request 等。
 
 ## AI
 
@@ -35,6 +41,10 @@ art: dots
 
 - [Strata](https://github.com/Niko1221/Strata) - 让 LLM 能在单张游戏显卡上运行的推理框架。
 - [BitNet](https://github.com/microsoft/BitNet) - 微软官方的 1-bit LLM 推理框架。
+
+### 多 Agent 聚合管理器
+
+- [Paseo](https://github.com/getpaseo/paseo) - 在电脑或手机上管理跨多个设备的 Agent。
 
 ## 开发
 

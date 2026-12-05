@@ -1,6 +1,6 @@
 ---
 title: Productivity tools I use
-date: 2026-11-02
+date: 2026-11-28
 art: dots
 ---
 
@@ -10,14 +10,20 @@ art: dots
 > [!NOTE]
 > To be updated.
 
-## Abilities
+# Software
 
-- [DeepSeek Harness](https://www.deepseek.com/en/harness) - AI Agent, including plugin system.
+## General Tools
+
+- [DeepSeek Harness](https://www.deepseek.com/en/harness) - AI Agent, including a plugin system. For installation and configuration, see: [DeepSeek Harness basic setup](./deepseek-harness-setup.md).
 - [Rayburst](https://github.com/AnInsomniacy/rayburst) - Aria2 Next download engine, a Motrix alternative.
-- [Raycast](https://www.raycast.com/) - Multifunction tool, including clipboard history, global search, and supporting extensions.
-- [Tinycast](https://github.com/abue-ammar/tinycast) - An open source alternative Raycast, macOS only.
+- [Raycast](https://www.raycast.com/) - Multifunction tool, including clipboard history, global search, and supporting extensions. For extensions, see: [Raycast Extensions](#raycast-extensions)
+- [Tinycast](https://github.com/abue-ammar/tinycast) - An open source alternative to Raycast, macOS only. Tinycast can use Raycast extensions directly: [Raycast Extensions](#raycast-extensions)
 - [capcap](https://github.com/realskyrin/capcap) - macOS only open source screenshot tool, supporting scroll screenshot(long pic).
 - [Atoll](https://github.com/Ebullioscopic/Atoll) - Provide dynamic island for macOS(for devices that earlier than the first PROLED XDR product).
+
+### Raycast Extensions
+
+- [GitHub](https://www.raycast.com/raycast/github) - A GitHub extension to quickly search repos, open issues, pull requests, and more.
 
 ## AI
 
@@ -30,10 +36,14 @@ art: dots
 
 - [repomix](https://github.com/yamadashy/repomix) - Pack your codebase into AI-friendly formats.
 
-### Self-host LLMs
+### Self-hosted LLMs
 
-- [Strata](https://github.com/Niko1221/Strata) - Inference framework that make LLMs runs on single gaming graphic card.
+- [Strata](https://github.com/Niko1221/Strata) - Inference framework that makes LLMs run on a single gaming graphics card.
 - [BitNet](https://github.com/microsoft/BitNet) - Microsoft's official inference framework for 1-bit LLMs.
+
+### Multi-Agent Aggregation Manager
+
+- [Paseo](https://github.com/getpaseo/paseo) - Manage agents across multiple devices from your computer or phone.
 
 ## Development
 
