@@ -13,7 +13,7 @@ Paseo不仅可以实现聚合管理，还可以让你连接的不同Agent之间�
 
 ## Paseo使用
 
-下载方式：[下载Paseo](https://paseo.sh/) 
+下载方式：[下载Paseo](https://paseo.sh/)
 
 Paseo可以管理本地Agent，也可以管理远端Agent，它们的操作方法完全相同。
 
@@ -25,14 +25,12 @@ Paseo可以管理本地Agent，也可以管理远端Agent，它们的操作方�
 
 ![1795939481343.png](https://pic.vincentthegamer.dpdns.org/i/2026/11/29/6b0bdcb5520bf.png)
 
-DeepSeek Harness连接可以考虑安装这个插件：
+想要将dsh接入paseo，安装我写的这个插件即可：[dsh-paseo-desktop](https://github.com/Vincent-the-gamer/paseo-dsh-desktop)
 
-> [!WARNING] 注意
-> 本插件会启动一个新的profile: paseo，所以插件不能共用，需要重新用`dsh --profile paseo add <插件名>`来添加。
-> 
-> 之前web/desktop profile已有插件的配置你可以让Agent帮忙复制过来，连同配置文件一起，总之有问题让Agent修复即可。
+> [!TIP] 提示
+> 我的插件是直接接管desktop profile，以后你可以不打开dsh，直接打开paseo使用dsh的功能。
 
-![1795940044833.png](https://pic.vincentthegamer.dpdns.org/i/2026/11/29/6b0bdef44238f.png)
+![1796541943890.png](https://pic.vincentthegamer.dpdns.org/i/2026/12/06/6b150e09da257.png)
 
 ## 连接远端Paseo Daemon
 

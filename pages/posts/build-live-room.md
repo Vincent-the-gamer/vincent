@@ -3,6 +3,7 @@ title: 在本地搭建一个视频直播推流服务(rtmp + hls)
 date: 2025-11-15
 lang: zh
 art: dots
+linkcopy: true
 ---
 
 ## 准备
@@ -63,8 +64,6 @@ password = "well"
 ```
 
 我简单地配置了rtmp（用于OBS推流）和hls（用于前端拉流播放）协议用于在我的博客中搭建直播间，
-
-直播间地址：[直播间](/live)
 
 配置文件写好后，使用：
 

@@ -44,7 +44,7 @@ art: dots
 
 ### 多 Agent 聚合管理器
 
-- [Paseo](https://github.com/getpaseo/paseo) - 在电脑或手机上管理跨多个设备的 Agent。
+- [Paseo](https://github.com/getpaseo/paseo) - 在电脑或手机上管理跨多个设备的 Agent。使用看
 
 ## 开发
 
