@@ -16,6 +16,7 @@ linkcopy: true
 - A small always-on (24/7) machine. Windows, macOS, and Linux all work. A low-power mini PC is recommended — I use one with an Intel N100 CPU, and a Mac Mini is another good option.
 - Any AI Agent (Codex, DeepSeek Harness, Pi Agent, etc.).
 - An API key from any model provider.
+- Git
 - GitHub CLI (`gh`).
 - A secondary GitHub account, used to open pull requests against your main repository.
 - Optional: an aggregator such as Paseo or Herdr, for remotely controlling Agents across multiple devices (I use Paseo).

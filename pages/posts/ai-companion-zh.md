@@ -17,6 +17,7 @@ linkcopy: true
 - 一台24/7开机的小主机，Windows, macOS, Linux均可，推荐低功耗小主机，我使用的是Intel N100 CPU小主机，或者你也可以用Mac Mini
 - 任意AI Agent(Codex, DeepSeek Harness, Pi Agent等)
 - 任意模型提供商的API Key
+- Git
 - GitHub CLI（gh)
 - GitHub小号，用于给主仓库提PR
 - 可选：Paseo或Herdr等聚合工具，用于远程控制多设备的Agent干活（我采用Paseo方案）
