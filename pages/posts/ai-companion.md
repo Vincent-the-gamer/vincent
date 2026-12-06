@@ -2,6 +2,7 @@
 title: Build Your AI Development Companion
 date: 2026-12-06
 art: dots
+linkcopy: true
 ---
 
 > [!TIP] Tip

@@ -1,4 +1,19 @@
 <script setup lang="ts">
+const { lang } = defineProps<{ lang?: string }>()
+
+const messages = {
+  zh: {
+    label: '复制本页链接，提供给 AI Agent',
+    copied: '已复制',
+  },
+  en: {
+    label: 'Copy this page link for your AI Agent',
+    copied: 'Copied',
+  },
+} as const
+
+const text = computed(() => (lang === 'zh' ? messages.zh : messages.en))
+
 const copied = ref(false)
 let resetTimer: ReturnType<typeof setTimeout> | undefined
 
@@ -34,10 +49,12 @@ onBeforeUnmount(() => clearTimeout(resetTimer))
 
 <template>
   <button type="button" class="linkcopy" :class="{ 'is-copied': copied }" @click="copyLink">
-    <span class="linkcopy-icon" :class="copied ? 'i-carbon-checkmark' : 'i-carbon-link'" aria-hidden="true" />
-    <span class="linkcopy-label">复制本页链接，提供给 AI Agent</span>
+    <span class="linkcopy-icon" aria-hidden="true">
+      <span class="linkcopy-glyph" :class="copied ? 'i-carbon-checkmark' : 'i-carbon-link'" />
+    </span>
+    <span class="linkcopy-label">{{ text.label }}</span>
     <span class="linkcopy-trail" aria-live="polite">
-      <span v-if="copied" class="linkcopy-done">已复制</span>
+      <span v-if="copied" class="linkcopy-done">{{ text.copied }}</span>
       <span v-else class="i-carbon-copy" aria-hidden="true" />
     </span>
   </button>
@@ -141,6 +158,12 @@ onBeforeUnmount(() => clearTimeout(resetTimer))
   border-color: rgb(45 212 191 / 0.7);
 }
 
+/*
+ * The circle background must live on this wrapper, not on the glyph itself:
+ * UnoCSS paints icons with `background-color: currentColor`, so a
+ * `background` shorthand on the glyph would replace the icon colour with the
+ * translucent circle colour and render the icon nearly invisible.
+ */
 .linkcopy-icon {
   display: inline-flex;
   align-items: center;
@@ -154,11 +177,15 @@ onBeforeUnmount(() => clearTimeout(resetTimer))
     inset 0 1px 0 rgb(255 255 255 / 0.9),
     0 1px 2px rgb(15 23 42 / 0.08);
   font-size: 1rem;
-  opacity: 0.8;
   transition:
     color 0.25s ease,
-    opacity 0.25s ease,
     transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.linkcopy-glyph {
+  display: inline-flex;
+  opacity: 0.8;
+  transition: opacity 0.25s ease;
 }
 
 .linkcopy-label {
@@ -205,8 +232,11 @@ onBeforeUnmount(() => clearTimeout(resetTimer))
 
 .linkcopy.is-copied .linkcopy-icon {
   color: #0f766e;
-  opacity: 1;
   transform: scale(1.06);
+}
+
+.linkcopy.is-copied .linkcopy-glyph {
+  opacity: 1;
 }
 
 .linkcopy.is-copied .linkcopy-trail {
@@ -270,6 +300,7 @@ html.dark .linkcopy.is-copied .linkcopy-icon {
   .linkcopy::before,
   .linkcopy::after,
   .linkcopy-icon,
+  .linkcopy-glyph,
   .linkcopy-trail {
     animation: none;
     transition: none;

@@ -140,7 +140,7 @@ onMounted(async () => {
       {{ frontmatter.subtitle }}
     </p>
     <div v-if="frontmatter.linkcopy === true" class="mt-4">
-      <CopyPostLink />
+      <CopyPostLink :lang="frontmatter.lang" />
     </div>
     <p v-if="frontmatter.draft" class="slide-enter" bg-orange-4:10 text-orange-4 border="l-3 orange-4" px4 py2>
       This is a draft post, the content may be incomplete. Please check back later.

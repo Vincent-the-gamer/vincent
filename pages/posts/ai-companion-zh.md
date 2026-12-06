@@ -3,6 +3,7 @@ title: 构建你的AI开发伙伴
 date: 2026-12-06
 lang: zh
 art: dots
+linkcopy: true
 ---
 
 > [!TIP] 提示
