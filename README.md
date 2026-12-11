@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="./public/avatar.jpeg" style="height: 80px;"/>
+    <img src="https://avatars.githubusercontent.com/u/64945568?s=400&u=7cdf49e04c0294375b1f46993c8401599b53e72f&v=4" style="height: 80px;"/>
 </p>
 
 <h1 align="center">vincent</h1>
