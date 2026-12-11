@@ -7,7 +7,7 @@ import { createSnackbar } from '@snackbar/core'
  * 因此直接使用 https，避免浏览器以「混合内容」为由拦截请求。
  * 该接口已开启 CORS（access-control-allow-origin: *），可从前端直接调用。
  */
-const API_URL = 'https://api-proxy.vince-g.xyz/jev'
+const API_URL = 'https://vapipro.netlify.app/jev'
 
 /** 问题类型：choice 从选项中选一个；noul 返回是/否概率；score 按有序标准打分。 */
 type JevType = 'choice' | 'noul' | 'score'
