@@ -1,15 +1,5 @@
-# Bun configuration — migrated from pnpm-workspace.yaml
-
 [install]
-# pnpm `allowBuilds` disabled lifecycle scripts for esbuild, sharp and vue-demi.
-# Bun blocks dependency lifecycle scripts by default, so no allowlist is needed.
-# Allow a package on demand with: bun pm trust <package>
-#
-# pnpm's `trustPolicy: no-downgrade`, `trustPolicyExclude` and
-# `minimumReleaseAgeExcludePrune` have no Bun equivalent. To get pnpm's
-# release-age protection back, set the age in seconds, e.g.:
-# minimumReleaseAge = 86400
+registry = "https://registry.npmmirror.com"
 
 [run]
-# pnpm `shellEmulator: true`
 shell = "bun"
