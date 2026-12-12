@@ -1,3 +1,4 @@
+import './scripts/undici-decompress-shim.ts'
 import MarkdownItShiki from '@shikijs/markdown-it'
 import {
   transformerNotationDiff,
