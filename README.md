@@ -31,7 +31,7 @@ export const createApp = ViteSSG(
 then
 
 ```shell
-pnpm run build
+bun run build
 ```
 
 ## Web Hash History + SPA
@@ -52,7 +52,7 @@ export const createApp = ViteSSG(
 then
 
 ```shell
-pnpm run spa-build
+bun run spa-build
 ```
 
 # License
