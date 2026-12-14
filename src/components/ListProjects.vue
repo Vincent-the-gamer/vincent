@@ -1,6 +1,42 @@
 <script setup lang="ts">
 defineProps<{ projects: Record<string, any[]> }>()
 
+// Remote icons can carry display-size hints in their URL query, e.g.
+//   https://.../logo.png?size=64      → 64×64
+//   https://.../logo.png?w=84&h=56    → exact box
+// The hints are consumed here and stripped from the URL that reaches the CDN,
+// so they only size the <img> and never rely on the remote host understanding them.
+const ICON_SIZE_KEYS = ['size', 'w', 'h'] as const
+
+function parseIconUrl(icon: string) {
+  const queryStart = icon.indexOf('?')
+  if (queryStart === -1) return { src: icon }
+
+  const base = icon.slice(0, queryStart)
+  const segments = icon.slice(queryStart + 1).split('&')
+  const keyOf = (segment: string) => segment.split('=')[0]
+
+  const read = (key: string) => {
+    const segment = segments.find((part) => keyOf(part) === key)
+    const value = Number(segment?.slice(key.length + 1))
+    return Number.isFinite(value) && value > 0 ? `${value}px` : undefined
+  }
+
+  // `size` sets both axes; a `w` / `h` hint overrides it per axis.
+  const size = read('size')
+  const width = read('w') ?? size
+  const height = read('h') ?? size
+  if (!width && !height) return { src: icon }
+
+  // Drop only the size hints; every other segment stays byte-for-byte intact,
+  // so CDN-specific params (`?q=tbn:...&s`) are never re-encoded.
+  const rest = segments.filter((part) => part && !(ICON_SIZE_KEYS as readonly string[]).includes(keyOf(part)))
+  return {
+    src: rest.length ? `${base}?${rest.join('&')}` : base,
+    style: { width, height },
+  }
+}
+
 function slug(name: string) {
   return name.toLowerCase().replace(/[\s\\/]+/g, '-')
 }
@@ -101,7 +137,7 @@ function resetCardTilt(e: MouseEvent) {
             />
 
             <!-- else -->
-            <img v-else-if="item.icon.includes('http')" class="text-3xl opacity-50" :src="item.icon" />
+            <img v-else-if="item.icon.includes('http')" class="text-3xl opacity-50" v-bind="parseIconUrl(item.icon)" />
             <div v-else class="text-3xl opacity-50" :class="item.icon || 'i-carbon-unknown'" />
           </div>
           <div class="flex-auto">

@@ -58,14 +58,13 @@ dsh plugin --profile desktop add <插件名>
 | 插件                                                                      | 用途                                                    |
 | ------------------------------------------------------------------------- | ------------------------------------------------------- |
 | [dsh-market](http://github.com/dsh-market/dsh-market)                     | 插件市场：在 DSH 里浏览、搜索、一键安装社区插件和主题   |
-| [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)   | 白嫖免费大模型                                          |
+| [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)   | 白嫖模型，谁用谁知道                                    |
 | [dsh-pocket](https://github.com/shaobeichen/dsh-pocket)                   | 通过局域网在手机等设备访问会话                          |
 | [dsh-im](https://github.com/xmanrui/dsh-im)                               | 把微信、飞书、Discord 等 IM 机器人接入 DSH              |
 | [dsh-soul-md](https://github.com/Scorp1o117/dsh-soul-md)                  | 人设卡与文件式长期记忆                                  |
 | [dsh-deep-whale](https://github.com/Small-tailqwq/dsh-deep-whale)         | 鲸鱼娘皮肤（maid-atelier / orca-link）与皮肤管理器      |
 | [dsh-pet](https://github.com/PC2005-cloud/dsh-pet)                        | 大肥鱼桌宠                                              |
 | [modsearch](https://github.com/liustack/modsearch)                        | 纯文本 agent 的联网搜索桥，算是联网搜索功能的增强插件吧 |
-| [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)   | 白嫖模型，谁用谁知道                                    |
 | [dsh-computer-use-win](https://github.com/Yu-tao-Li/dsh-computer-use-win) | 给Windows系统上的dsh带来Computer Use的能力              |
 | [dsh-meme](https://github.com/yyh-001/dsh-meme)                           | 让Agent主动发表情包，有图库，还可以上传图片             |
 

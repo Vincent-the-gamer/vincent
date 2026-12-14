@@ -24,7 +24,7 @@ projects:
     - name: 'dufs-extra'
       link: 'https://github.com/Vincent-the-gamer/dufs-extra'
       desc: '为dufs设计的更好用的前端页面'
-      icon: 'https://cdn.jsdelivr.net/gh/sigoden/dufs@main/assets/favicon.ico'
+      icon: 'https://cdn.jsdelivr.net/gh/sigoden/dufs@main/assets/favicon.ico?size=56'
 
   AI项目:
     - name: 'Strata'
@@ -75,6 +75,11 @@ projects:
       icon: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUY2sdc1maSyq5zDpca20o281dn2RIMqbPWigkkpoKiA&s'
 
   实用工具推荐:
+    - name: 'PicLite 图轻'
+      link: 'https://amiaoapp.github.io/PicLite/'
+      desc: '压缩图片的应用，有Web和客户端，数据不上传'
+      icon: 'https://cdn.jsdelivr.net/gh/amiaoapp/PicLite@main/public/piclite-cat-head-light.png?size=56'
+
     - name: '汉典'
       link: 'https://www.zdic.net'
       desc: '可以使用部首搜索特殊文字、异体字等'

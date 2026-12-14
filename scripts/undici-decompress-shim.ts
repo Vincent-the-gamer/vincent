@@ -18,8 +18,6 @@ const undici = createRequire(import.meta.url)('undici') as {
 
 if (typeof undici.interceptors.decompress !== 'function') {
   undici.interceptors.decompress =
-    () =>
-    (dispatch: (opts: unknown, handler: unknown) => unknown) =>
-    (opts: unknown, handler: unknown) =>
+    () => (dispatch: (opts: unknown, handler: unknown) => unknown) => (opts: unknown, handler: unknown) =>
       dispatch(opts, handler)
 }
