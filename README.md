@@ -10,7 +10,8 @@
 
 # Visit
 
-[https://blog.vince-g.xyz/](https://blog.vince-g.xyz/)
+- https://vince-me.netlify.app/
+- https://vincentthegamer.dpdns.org/
 
 # Router Mode
 
