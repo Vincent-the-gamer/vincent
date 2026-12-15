@@ -1,0 +1,27 @@
+[build]
+command = "bun run build"
+publish = "dist"
+
+[build.environment]
+NODE_VERSION = "22"
+BUN_VERSION = "1.4.5"
+NETLIFY_USE_BUN = "true"
+
+# Vite SSG renders static pages as flat HTML files (posts.html, projects.html, ...).
+# Enable Clean URLs / Pretty URLs so /posts serves posts.html.
+[build.processing.html]
+pretty_urls = true
+
+# Dynamic routes (e.g. /lpd-detail/:id) are not pre-rendered; let the client-side
+# router handle them, and let the catch-all route in pages/[...404].md render 404s.
+[[redirects]]
+from = "/*"
+to = "/index.html"
+status = 200
+
+[[headers]]
+for = "/*"
+[headers.values]
+X-Content-Type-Options = "nosniff"
+X-Frame-Options = "SAMEORIGIN"
+Referrer-Policy = "strict-origin-when-cross-origin"
