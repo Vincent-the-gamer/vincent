@@ -20,6 +20,7 @@ art: dots
 - [Tinycast](https://github.com/abue-ammar/tinycast) - An open source alternative to Raycast, macOS only. Tinycast can use Raycast extensions directly: [Raycast Extensions](#raycast-extensions)
 - [capcap](https://github.com/realskyrin/capcap) - macOS only open source screenshot tool, supporting scroll screenshot(long pic).
 - [Atoll](https://github.com/Ebullioscopic/Atoll) - Provide dynamic island for macOS(for devices that earlier than the first PROLED XDR product).
+- [Thaw](https://github.com/thaw-app/Thaw) - macOS menubar manager, can hide your menu icons.
 
 ### Raycast Extensions
 
