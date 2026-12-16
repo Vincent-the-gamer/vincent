@@ -33,7 +33,7 @@
     "vue-router-better-scroller": "^0.0.0"
   },
   "devDependencies": {
-    "@iconify/json": "^2.2.568",
+    "@iconify/json": "^2.2.569",
     "@shikijs/markdown-it": "^4.6.1",
     "@shikijs/transformers": "^4.6.1",
     "@types/diacritics": "^1.3.3",
@@ -71,7 +71,7 @@
     "unplugin-icons": "^24.0.1",
     "unplugin-vue-components": "^32.1.0",
     "unplugin-vue-markdown": "^32.1.1",
-    "vite": "^8.4.3",
+    "vite": "^8.4.4",
     "vite-plugin-inspect": "^12.1.0",
     "vite-plugin-optimize-exclude": "^0.0.1",
     "vite-plugin-pages": "^0.33.3",
@@ -79,7 +79,7 @@
     "vite-svg-loader": "^5.1.3"
   },
   "resolutions": {
-    "vite": "^8.4.3"
+    "vite": "^8.4.4"
   },
   "packageManager": "bun@1.4.5"
 }
