@@ -1,5 +1,5 @@
 ---
-title: macOS不想用国服Apple智能，如何检查是否已下载本地端侧模型？
+title: 国服Apple智能，如何检查是否已下载本地端侧模型(macOS)？
 date: 2026-12-15
 lang: zh
 art: dots
@@ -11,7 +11,7 @@ B站有人拿到iOS 27.3 Beta的系统镜像包，通过逆向分析发现，国
 
 **本人极度讨厌这样的行为**，并且合理推断macOS也是这样的，遂让大肥鱼检查了我的系统。
 
-![1797317438591.png](https://pic.vincentthegamer.dpdns.org/images/2026/12/15/5dcbecb7113b1.png)
+![5dcbecb7113b1](https://pic.vincentthegamer.dpdns.org/i/3KlZi3b1-mo-z-W4.png)
 
 ## 适用范围
 

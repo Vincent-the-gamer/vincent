@@ -35,7 +35,7 @@ graph TD
 
 安装完毕后，第一件要做的事，添加dsh命令到环境变量：
 
-![dsh-command.png](https://pic.vincentthegamer.dpdns.org/images/2026/12/13/ea0f82b797be9.png)
+![ea0f82b797be9](https://pic.vincentthegamer.dpdns.org/i/RqtOhS9DSvMLRYMx.png)
 
 ## 对于Desktop客户端，记住使用dsh命令时，带上 `--profile desktop`
 
@@ -74,7 +74,7 @@ dsh plugin --profile desktop add <插件名>
 
 Desktop 客户端里最省事的方式是直接在应用内装：
 
-![install-plugin.png](https://pic.vincentthegamer.dpdns.org/images/2026/12/13/2429b4811a1a7.png)
+![2429b4811a1a7](https://pic.vincentthegamer.dpdns.org/i/QwIQ_GmQjk-inSO2.png)
 
 用命令行的话，还是同一个模板：
 
@@ -84,7 +84,7 @@ dsh plugin --profile desktop add dshmarket
 
 装完后记得打开侧边栏：
 
-![dshmarket1.png](https://pic.vincentthegamer.dpdns.org/images/2026/12/13/f83cfa099a408.png)
+![f83cfa099a408](https://pic.vincentthegamer.dpdns.org/i/Ks7GUfsvKIvheeE7.png)
 
 > [!WARNING] 市场不等于安全审计
 > 它只保证插件来源在收录列表里。插件是第三方代码，跑在你 agent 的权限下，装之前扫一眼仓库和它申请的权限。
@@ -114,7 +114,7 @@ dsh plugin --profile desktop add @ebony-vinyl/dsh-our-free-model@latest
 
 自己去研究，相信你能找出适合自己的方案。
 
-![dsh-our-free-model.png](https://pic.vincentthegamer.dpdns.org/images/2026/12/13/a469656b3573f.png)
+![a469656b3573f](https://pic.vincentthegamer.dpdns.org/i/2Zu99LETSJiIm4bZ.png)
 
 ## 补充：接入免费Agnes多模态模型
 
@@ -130,7 +130,7 @@ Agnes AI分为 [国内站](https://agnes-ai.cn/) 和 [国外站](https://agnes-a
 
 `dsh-pocket` 解决的是「人离开电脑，但会话还想继续」的问题。它会把当前会话通过局域网暴露出来，因为dsh做了安全措施，禁止了`0.0.0.0`的访问，这个插件可以解决这个问题。
 
-![dsh-pocket.png](https://pic.vincentthegamer.dpdns.org/images/2026/12/13/ffb53c89799ca.png)
+![ffb53c89799ca](https://pic.vincentthegamer.dpdns.org/i/4kAg7Jd3mc_TzVvA.png)
 
 安装：
 
@@ -310,6 +310,6 @@ dsh plugin --profile desktop add github:PC2005-cloud/dsh-pet
 
 下图里，背景是 `maid-atelier` 皮肤，桌宠是 `dsh-pet`：
 
-![whale-theme.png](https://pic.vincentthegamer.dpdns.org/images/2026/12/13/5ec57ff6db8a8.png)
+![5ec57ff6db8a8](https://pic.vincentthegamer.dpdns.org/i/3b9pIyB3OUJtGV9D.png)
 
 命令行装完如果没立刻变化，刷新页面或重启客户端。

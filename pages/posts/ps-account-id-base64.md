@@ -17,7 +17,7 @@ type: tool
 
 16位Hex ID是指这个：
 
-![chiaki.png](https://pic.vincentthegamer.dpdns.org/images/2026/12/13/bd34e9c0b1c83.png)
+![bd34e9c0b1c83](https://pic.vincentthegamer.dpdns.org/i/S8KgQFrsJ75PlH2g.png)
 
 如果是正版机，直接访问：https://psn.flipscreen.games/
 
