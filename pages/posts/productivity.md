@@ -21,6 +21,8 @@ art: dots
 - [capcap](https://github.com/realskyrin/capcap) - macOS only open source screenshot tool, supporting scroll screenshot(long pic).
 - [Atoll](https://github.com/Ebullioscopic/Atoll) - Provide dynamic island for macOS(for devices that earlier than the first PROLED XDR product).
 - [Thaw](https://github.com/thaw-app/Thaw) - macOS menubar manager, can hide your menu icons.
+- [FilmCraft](https://github.com/storytold/filmcraft) - Open source alternative of Adobe Premiere Pro.
+- [PhotoCraft](https://github.com/storytold/photocraft) - Open source alternative of Adobe Photoshop.
 
 ### Raycast Extensions
 

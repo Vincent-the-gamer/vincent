@@ -22,6 +22,8 @@ art: dots
 - [capcap](https://github.com/realskyrin/capcap) - 仅支持 macOS 的开源截图工具，支持滚动截图（长图）。
 - [Atoll](https://github.com/Ebullioscopic/Atoll) - 为 macOS 提供灵动岛（比首批 PROLED XDR 设备还早的设备可以安装）。
 - [Thaw](https://github.com/thaw-app/Thaw) - macOS 顶部菜单栏管理工具，可以隐藏你的菜单栏图标。
+- [FilmCraft](https://github.com/storytold/filmcraft) - Adobe Premiere Pro的开源平替。
+- [PhotoCraft](https://github.com/storytold/photocraft) - Adobe Photoshop的开源平替。
 
 ### Raycast 扩展
 
