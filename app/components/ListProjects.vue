@@ -71,9 +71,7 @@ function resetCardTilt(e: MouseEvent) {
 <template>
   <div max-w-300 mx-auto>
     <div v-for="(key, cidx) in Object.keys(projects)" :key="key" slide-enter :style="{ '--enter-stage': cidx + 1 }">
-      <h4 :id="slug(key)" class="mt-15 mb-2 font-bold text-center op75">
-        {{ key }}
-      </h4>
+      <h4 :id="slug(key)" class="project-group-title mt-15 mb-2 font-bold text-center">{{ key }}</h4>
       <div
         class="project-grid py-2 max-w-500 w-max mx-auto"
         grid="~ cols-1 md:cols-2 gap-4"
@@ -92,16 +90,20 @@ function resetCardTilt(e: MouseEvent) {
         >
           <div v-if="item.icon" class="pt-2 pr-5">
             <!-- pic -->
-            <img v-if="item.icon === 'picdiet'" class="text-4xl w-220px h-35px" src="/images/projects/picdiet.png" />
-            <img v-else-if="item.icon === 'github'" class="text-4xl w-200px h-88px" src="/images/projects/github.png" />
+            <img v-if="item.icon === 'picdiet'" class="text-4xl w-220px h-35px" src="/images/projects/picdiet.webp" />
+            <img
+              v-else-if="item.icon === 'github'"
+              class="text-4xl w-200px h-88px"
+              src="/images/projects/github.webp"
+            />
             <img
               v-else-if="item.icon === 'transfonter'"
               class="text-4xl w-300px h-30px"
-              src="/images/projects/transfonter.png"
+              src="/images/projects/transfonter.webp"
             />
-            <img v-else-if="item.icon === 'vizzy'" class="text-4xl w-80px h-50px" src="/images/projects/vizzy.png" />
+            <img v-else-if="item.icon === 'vizzy'" class="text-4xl w-80px h-50px" src="/images/projects/vizzy.webp" />
 
-            <img v-else-if="item.icon === 'estelle'" src="/images/projects/estelle.png" text-4xl w-80px h-80px />
+            <img v-else-if="item.icon === 'estelle'" src="/images/projects/estelle.webp" text-4xl w-80px h-80px />
 
             <!-- ico -->
             <img
@@ -141,10 +143,10 @@ function resetCardTilt(e: MouseEvent) {
             <div v-else class="text-3xl opacity-50" :class="item.icon || 'i-carbon-unknown'" />
           </div>
           <div class="flex-auto">
-            <div class="text-normal color-black dark:color-white">
+            <div class="project-title">
               {{ item.name }}
             </div>
-            <div class="desc text-sm opacity-90 font-normal" v-html="item.desc" />
+            <div class="desc project-desc text-sm font-normal" v-html="item.desc" />
           </div>
         </a>
       </div>

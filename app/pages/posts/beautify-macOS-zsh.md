@@ -10,7 +10,7 @@ art: dots
 知周所众（）, macOS默认zsh终端一打开，就是一个白白的小窗口。
 
 **尺寸: 行数x列数：80x24**
-![shell-options](/images/posts/macos-zsh/default-zsh.png)
+![shell-options](/images/posts/macos-zsh/default-zsh.webp)
 
 难看的一批，但是我又不想安装第三方shell客户端（如iTerm啥的），所以，就针对默认shell进行一个置的配<sup>（配置）</sup>。
 
@@ -20,7 +20,7 @@ art: dots
 
 打开终端，按下`command + ,`, 即可打开该设置页面。在这里，你可以针对窗口背景颜色，字体啥的进行一个简单的设置。
 
-![shell-options](/images/posts/macos-zsh/shell-options.png)
+![shell-options](/images/posts/macos-zsh/shell-options.webp)
 
 推荐点击左下角`+号` 创建一个自己的配置, 如上图所示，`Vincent`是我添加的配置。 可以看到，可以自定义背景图片的。
 
@@ -36,7 +36,7 @@ art: dots
 
 **当前背景效果:**
 
-![black-bg](/images/posts/macos-zsh/zsh-black-bg.png)
+![black-bg](/images/posts/macos-zsh/zsh-black-bg.webp)
 
 ## 第二步：修改`.zshrc`，开启终端CLI的配色
 
@@ -189,4 +189,4 @@ export PS1='\[\033[01;36m\]\u@\h\[\033[01;32m\] \W\$\[\033[00m\] '
 
 # 我的配置效果
 
-![my-zsh](/images/posts/macos-zsh/my-zsh.png)
+![my-zsh](/images/posts/macos-zsh/my-zsh.webp)

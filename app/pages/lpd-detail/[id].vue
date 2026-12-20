@@ -72,14 +72,15 @@ function difficultyColor(difficulty: number): Record<string, string> {
 
 <style scoped>
 a {
-  color: rgb(195, 0, 255);
+  color: var(--c-accent);
   text-decoration: underline;
+  text-underline-offset: 3px;
   &:hover {
-    color: rgb(143, 0, 117);
+    color: var(--c-accent-2);
   }
 
   &#dld {
-    color: black;
+    color: var(--c-ink);
     text-decoration: none;
   }
 }

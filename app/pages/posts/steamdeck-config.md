@@ -6,7 +6,7 @@ art: dots
 ---
 
 <p align="center">
-    <img src="/images/posts/steamdeck/steamdeck.png" style="border: none;"/>
+    <img src="/images/posts/steamdeck/steamdeck.webp" style="border: none;"/>
 </p>
 
 > [!TIP] Tip
@@ -118,7 +118,7 @@ For Windows users, `VNC Viewer` is an option.
 
 The app in the picture below is `Royal TSX`.
 
-![remote](/images/posts/steamdeck/remote-desktop.png)
+![remote](/images/posts/steamdeck/remote-desktop.webp)
 
 # Customizations
 
@@ -150,7 +150,7 @@ paru -Sy localsend-bin
 # or yay -Sy
 ```
 
-![localsend](/images/posts/steamdeck/localsend.png)
+![localsend](/images/posts/steamdeck/localsend.webp)
 
 ## Google Chrome
 
@@ -164,7 +164,7 @@ Official Site: [https://decky.xyz/](https://decky.xyz/)
 
 GitHub: [https://github.com/SteamDeckHomebrew/decky-loader](https://github.com/SteamDeckHomebrew/decky-loader)
 
-![decky](/images/posts/steamdeck/decky.png)
+![decky](/images/posts/steamdeck/decky.webp)
 
 ### Install `Decky Loader`
 
@@ -172,7 +172,7 @@ Firstly, Do the following things:
 
 1. Switch to `Gaming Mode`,
 2. Push `STEAM` Button, Choose `Settings`, find `Development Mode` and enable it, Your menu has a new option: `Developer` now.
-   ![decky](/images/posts/steamdeck/developer-mode.png)
+   ![decky](/images/posts/steamdeck/developer-mode.webp)
 3. Choose `Developer`, find `CEF Remote Debugging` and enable it.
 
 4. Restart Steam Deck (Reboot).
@@ -217,7 +217,7 @@ Sometimes, `Decky` disappear after `SteamOS update`, just reinstall it using the
 ### Plugins I currently use
 
 - `SteamGridDB` - Add artwork to your non-steam apps.
-  ![steamgriddb](/images/posts/steamdeck/SteamGridDB.png)
+  ![steamgriddb](/images/posts/steamdeck/SteamGridDB.webp)
 - `vibrantDeck` - Change saturation of your screen.
 
 ## RPCS3 (PS3 Emulator)
@@ -226,7 +226,7 @@ See this part in my repo: [https://github.com/Vincent-the-gamer/linux-rpcs3-quic
 
 ## Chiaki4deck (Stream play PS4/PS5 games)
 
-![chiaki4deck](/images/posts/steamdeck/chiaki4deck.png)
+![chiaki4deck](/images/posts/steamdeck/chiaki4deck.webp)
 
 ### Installation
 
@@ -238,7 +238,7 @@ See: [https://streetpea/images/posts/steamdeck/.io/chiaki4deck/setup](https://st
 
 Recommended video config:
 
-![recommend](/images/posts/steamdeck/chiaki4deck-recommend.png)
+![recommend](/images/posts/steamdeck/chiaki4deck-recommend.webp)
 
 Change the bitrate to 10000 if your connection is unstable or slow.
 

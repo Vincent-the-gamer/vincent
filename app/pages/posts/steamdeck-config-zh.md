@@ -6,7 +6,7 @@ art: dots
 ---
 
 <p align="center">
-    <img src="/images/posts/steamdeck/steamdeck.png" style="border: none;"/>
+    <img src="/images/posts/steamdeck/steamdeck.webp" style="border: none;"/>
 </p>
 
 > [!TIP] 小贴士
@@ -115,7 +115,7 @@ sudo pacman-key --populate holo
 Windows平台可以使用`VNC Viewer`。
 下图为：`Royal TSX`。
 
-![remote](/images/posts/steamdeck/remote-desktop.png)
+![remote](/images/posts/steamdeck/remote-desktop.webp)
 
 # 个性化设置
 
@@ -147,7 +147,7 @@ paru -Sy localsend-bin
 # 或者yay -Sy
 ```
 
-![localsend](/images/posts/steamdeck/localsend.png)
+![localsend](/images/posts/steamdeck/localsend.webp)
 
 ## Google Chrome浏览器
 
@@ -161,7 +161,7 @@ Decky Loader官网: [https://decky.xyz/](https://decky.xyz/)
 
 GitHub: [https://github.com/SteamDeckHomebrew/decky-loader](https://github.com/SteamDeckHomebrew/decky-loader)
 
-![decky](/images/posts/steamdeck/decky.png)
+![decky](/images/posts/steamdeck/decky.webp)
 
 ### 如何安装 `Decky Loader`
 
@@ -169,7 +169,7 @@ GitHub: [https://github.com/SteamDeckHomebrew/decky-loader](https://github.com/S
 
 1. 切换到`游戏模式`,
 2. 按下 `STEAM` 键, 选择 `设置`, 找到 `开发者模式` 并启用, 你的菜单此时会多出一个`开发者`选项。~~（这里配图是英文的懒得换了）~~
-   ![developer](/images/posts/steamdeck/developer-mode.png)
+   ![developer](/images/posts/steamdeck/developer-mode.webp)
 3. 选择 `开发者`栏, 找到 `CEF远程调试` 并启用它。
 4. 重启你的Steam Deck系统。
 
@@ -215,7 +215,7 @@ curl -L http://dl.ohmydeck.net | sh
 ### 我当前使用的插件
 
 - `SteamGridDB` - 为你的非Steam应用添加封面图片。
-  ![steamgriddb](/images/posts/steamdeck/SteamGridDB.png)
+  ![steamgriddb](/images/posts/steamdeck/SteamGridDB.webp)
 - `vibrantDeck` - 调整屏幕对比度。
 
 ## RPCS3 (PS3模拟器)
@@ -224,7 +224,7 @@ curl -L http://dl.ohmydeck.net | sh
 
 ## Chiaki4deck (串流游玩PS4/PS5)
 
-![chiaki4deck](/images/posts/steamdeck/chiaki4deck.png)
+![chiaki4deck](/images/posts/steamdeck/chiaki4deck.webp)
 
 ### 安装
 
@@ -236,7 +236,7 @@ curl -L http://dl.ohmydeck.net | sh
 
 推荐视频设置选项:
 
-![recommend](/images/posts/steamdeck/chiaki4deck-recommend.png)
+![recommend](/images/posts/steamdeck/chiaki4deck-recommend.webp)
 
 如果你的连接不稳定或者缓慢，推荐将比特率调至10000。
 

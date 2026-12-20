@@ -29,18 +29,18 @@
 
 <style lang="css" scoped>
 .path {
-  animation: path-animation 12s cubic-bezier(0.7, 0, 0.3, 1) infinite;
-  stroke: #000;
+  animation: path-animation 1.6s cubic-bezier(0.7, 0, 0.3, 1) both;
+  stroke: var(--c-ink, #17020f);
   stroke-width: 1.2;
-  fill: #000;
-  fill-opacity: 0;
+  fill: var(--c-ink, #17020f);
+  fill-opacity: 1;
   stroke-linecap: round;
   stroke-linejoin: round;
 }
 
 .dark .path {
-  stroke: white;
-  fill: white;
+  stroke: var(--c-ink, #fff1fb);
+  fill: var(--c-ink, #fff1fb);
 }
 
 @keyframes path-animation {
@@ -49,40 +49,24 @@
     stroke-dashoffset: 4917;
     fill-opacity: 0;
   }
-  40% {
-    stroke-dasharray: 4917;
-    stroke-dashoffset: 0;
-    fill-opacity: 0.8;
-  }
-  50% {
-    stroke-dasharray: 4917;
-    stroke-dashoffset: 0;
-    fill-opacity: 1;
-  }
-  75% {
-    stroke-dasharray: 4917;
-    stroke-dashoffset: 0;
-    fill-opacity: 1;
-  }
-  80% {
-    stroke-dasharray: 4917;
-    stroke-dashoffset: 0;
-    fill-opacity: 0.3;
-  }
-  80% {
+  55% {
     stroke-dasharray: 4917;
     stroke-dashoffset: 0;
     fill-opacity: 0;
   }
-  90% {
-    stroke-dasharray: 4917;
-    stroke-dashoffset: 4917;
-    fill-opacity: 0;
-  }
+  80%,
   100% {
     stroke-dasharray: 4917;
-    stroke-dashoffset: 4917;
-    fill-opacity: 0;
+    stroke-dashoffset: 0;
+    fill-opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .path {
+    animation: none;
+    stroke-dashoffset: 0;
+    fill-opacity: 1;
   }
 }
 </style>

@@ -4,8 +4,6 @@ import { scrollIntoView } from '~/logics/scrollIntoView'
 
 defineProps<{ lpds: LaunchpadItem[] }>()
 
-const dark = useDark()
-
 function buildLink(lpd: LaunchpadItem): string {
   let link = lpd.link || '#'
   if (link !== '#') {
@@ -30,17 +28,13 @@ function buildLink(lpd: LaunchpadItem): string {
       v-for="lpd of lpds"
       :id="lpd.id"
       :key="lpd.id"
-      class="border-rd-9px hover:cursor-pointer m-10px transition-all-500 p-15px border-1px border-solid border-gray hover:scale-102% hover:box-shadow-0-0-15px-gray"
-      :class="dark ? 'hover:bg-rgba-30-30-30-0.8' : 'hover:bg-rgba-240-240-240-0.8'"
+      class="lpd-card border-rd-9px hover:cursor-pointer m-10px transition-all-500 p-15px border-1px border-solid border-gray"
       @click="$router.push(buildLink(lpd) || '#')"
     >
-      <span
-        class="border-0 m-0 position-relative top-5px left-5px font-size-16px"
-        :class="dark ? 'color-white' : 'color-black'"
-      >
+      <span class="border-0 m-0 position-relative top-5px left-5px font-size-16px">
         {{ lpd.date }}
       </span>
-      <h3 class="m-0 m-l-5px" :class="dark ? 'color-white' : 'color-black'">
+      <h3 class="m-0 m-l-5px">
         {{ lpd.name }}
       </h3>
       <p mt-2 ml-1>

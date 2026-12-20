@@ -17,7 +17,7 @@ GitHub: https://github.com/sigoden/dufs
 
 当你运行dufs后，打开它的webui，发现是这样的：
 
-![dufs-webui](/images/posts/dufs/dufs.png)
+![dufs-webui](/images/posts/dufs/dufs.webp)
 
 感觉稍稍有点简陋，所以我们用这个前端包来美化下：https://github.com/TransparentLC/dufs-material-assets
 
@@ -30,7 +30,7 @@ dufs --assets dufs-material-assets
 
 可以看到这样的界面：
 
-![asset-plain](/images/posts/dufs/asset-plain.png)
+![asset-plain](/images/posts/dufs/asset-plain.webp)
 
 所以我们可以配置一下背景图片啥的，修改`index.html`：
 
@@ -100,7 +100,7 @@ window.__INITIAL_DATA__ = JSON.parse(decodeURIComponent(escape(atob('__INDEX_DAT
 
 配置后可以稍微好看点：
 
-![asset-back](/images/posts/dufs/asset-back.jpeg)
+![asset-back](/images/posts/dufs/asset-back.webp)
 
 当然，你也可以修改前端js和css来集成更好看的UI，具体案例可以看项目仓库给出的示例网站：
 

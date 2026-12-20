@@ -25,7 +25,7 @@ useSeoMeta({
 
 <template>
   <NuxtRouteAnnouncer />
-  <NuxtLoadingIndicator color="#888" :height="2" />
+  <NuxtLoadingIndicator color="#ef1889" :height="3" />
   <NuxtLayout>
     <NuxtPage />
   </NuxtLayout>

@@ -5,7 +5,7 @@ art: dots
 ---
 
 <script setup>
-const typewriterStyles = `color: deeppink; font-size: 18px;`
+const typewriterStyles = `color: var(--c-accent); font-size: 18px; font-weight: 800;`
 const typewriterStrs = [
   `I'm a <span style="${typewriterStyles}">gamer.</span>`,
   `I'm a <span style="${typewriterStyles}">hobbyist programmer.</span>`,

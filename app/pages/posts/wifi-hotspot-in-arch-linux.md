@@ -78,7 +78,7 @@ paru -S linux-wifi-hotspot dnsmasq
 
 然后启动热点即可。同时，你也可以选择要启用的Wifi频段（2.4G/5G）。
 
-![hotspot](/images/posts/linux-wifi-hotspot.png)
+![hotspot](/images/posts/linux-wifi-hotspot.webp)
 
 ## 命令行工具
 

@@ -14,7 +14,7 @@ art: dots
 
 预览：
 
-![arch-preview](/images/posts/arch-installation/arch-preview.png)
+![arch-preview](/images/posts/arch-installation/arch-preview.webp)
 
 # 前置准备工作
 
@@ -24,7 +24,7 @@ Arch镜像下载：https://archlinux.org/download/
 
 页面往下拉，找到China的镜像源部分下载就好。
 
-![image-source](/images/posts/arch-installation/image-source.png)
+![image-source](/images/posts/arch-installation/image-source.webp)
 
 镜像源网站中一般都有SHA256的txt文件，用来校验镜像文件完整性，如果你需要校验，可以运行以下命令:
 
@@ -71,13 +71,13 @@ certutil -hashfile 镜像文件.iso SHA256
 
 在上述操作后，系统重启应该会自己进入Live CD了，此时应该会看到一个类似的黑框框：
 
-![livecd-menu](/images/posts/arch-installation/livecd-menu.png)
+![livecd-menu](/images/posts/arch-installation/livecd-menu.webp)
 
 选择`Arch Linux install medium (x86_64, UEFI)`即可，其它架构和启动模式类似。
 
 然后正式进入Live CD
 
-![arch-livecd](/images/posts/arch-installation/arch-livecd.png)
+![arch-livecd](/images/posts/arch-installation/arch-livecd.webp)
 
 ## 禁用reflector服务
 
@@ -175,7 +175,7 @@ Server = https://repo.huaweicloud.com/archlinux/$repo/os/$arch # 华为开源镜
 Server = http://mirror.lzu.edu.cn/archlinux/$repo/os/$arch # 兰州大学开源镜像站
 ```
 
-![pacman-mirrorlist](/images/posts/arch-installation/pacman-mirrorlist.png)
+![pacman-mirrorlist](/images/posts/arch-installation/pacman-mirrorlist.webp)
 
 ## 分区和格式化（btrfs文件系统，单硬盘，单系统）
 
@@ -209,7 +209,7 @@ cfdisk /dev/nvmexn1 # x是数字0, 1, 2等
 
 进入`cfdisk`分区工具之后，你会看到如图所示的界面。~~（此图片仅供参考，一切内容以你自己的电脑为准）~~ 通过方向键`↑`和`↓`可以在要操作磁盘分区或空余空间中移动；通过方向键 ← 和 → 在对当前高亮的磁盘分区或空余空间要执行的操作中移动。
 
-![cfdisk](/images/posts/arch-installation/cfdisk.png)
+![cfdisk](/images/posts/arch-installation/cfdisk.webp)
 
 重点是下面菜单！！！看清楚了我们就开始分区。
 
@@ -222,7 +222,7 @@ cfdisk /dev/nvmexn1 # x是数字0, 1, 2等
 
 默认新建的类型是`Linux filesystem`，我们需要将类型更改为`EFI System`。选中操作`[Type]`，然后按下回车`Enter`, 通过方向键`↑` 和`↓` 选中`EFI System`，最后按下回车`Enter`
 
-![partition-type](/images/posts/arch-installation/partition-type.png)
+![partition-type](/images/posts/arch-installation/partition-type.webp)
 
 Swap分区类似，然后最后再创建主分区，注意主分区最后创建！！因为要使用剩下的所有空间！主分区就不用修改类型了，也就是保持`Linux filesystem`
 
@@ -354,8 +354,8 @@ hwclock --systohc
 
 1. 编辑`/etc/locale.gen`，去掉`en_US.UTF-8 UTF-8`以及`zh_CN.UTF-8 UTF-8`行前的注释符号（`#`）：
 
-![locale](/images/posts/arch-installation/locale.png)
-![locale-2](/images/posts/arch-installation/locale-2.png)
+![locale](/images/posts/arch-installation/locale.webp)
+![locale-2](/images/posts/arch-installation/locale-2.webp)
 
 2. 生成locale
 
@@ -427,7 +427,7 @@ vim /etc/default/grub
 
 PS: `nowatchdog`参数无法禁用英特尔的看门狗硬件，改为`modprobe.blacklist=iTCO_wdt`即可。
 
-![grub-config](/images/posts/arch-installation/grub-config.png)
+![grub-config](/images/posts/arch-installation/grub-config.webp)
 
 如果你安装了`os-prober`，则需要添加一行：`GRUB_DISABLE_OS_PROBER=false`
 
@@ -467,10 +467,10 @@ reboot # 重启
 
 进入GRUB界面：
 
-![grub](/images/posts/arch-installation/grub.png)
+![grub](/images/posts/arch-installation/grub.webp)
 
 使用root用户登录：
-![login](/images/posts/arch-installation/login.png)
+![login](/images/posts/arch-installation/login.webp)
 
 设置开机自动联网：
 

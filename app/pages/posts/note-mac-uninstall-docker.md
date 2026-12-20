@@ -15,11 +15,11 @@ type: note
 
 在 Mac 上打开Docker Desktop，在上方状态栏中找到troubleshoot然后点击。
 
-![menu](/images/posts/uninstall-docker/menu.png)
+![menu](/images/posts/uninstall-docker/menu.webp)
 
 进入troubleshoot菜单后可点击Uninstall按钮完全卸载Docker
 
-![troubleshoot](/images/posts/uninstall-docker/troubleshoot.png)
+![troubleshoot](/images/posts/uninstall-docker/troubleshoot.webp)
 
 ## 情况二：打不开 Docker Desktop
 

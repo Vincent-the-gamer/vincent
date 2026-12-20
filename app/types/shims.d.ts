@@ -12,23 +12,3 @@ declare module 'virtual:search-index' {
   const docs: SearchDoc[]
   export default docs
 }
-
-declare module 'aplayer' {
-  interface APlayerAudio {
-    name: string
-    artist: string
-    url: string
-    cover: string
-  }
-
-  interface APlayerOptions {
-    container: HTMLElement | string
-    fixed?: boolean
-    audio?: APlayerAudio[]
-  }
-
-  export default class APlayer {
-    constructor(options: APlayerOptions)
-    destroy(): void
-  }
-}

@@ -77,23 +77,16 @@ function rememberSearch() {
   recentSearches.value = [value, ...recentSearches.value.filter((item) => item !== value)].slice(0, 6)
 }
 
-function openDoc(path: string, anchor?: string) {
-  const isSamePath = route.path.replace(/\/+$/, '') === path.replace(/\/+$/, '')
+function openDoc(path: string) {
   closeSearch()
-
-  if (anchor && isSamePath) {
-    document.getElementById(anchor)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
-    window.history.replaceState(window.history.state, '', `#${anchor}`)
-    return
-  }
-
-  void router.push(anchor ? { path, hash: `#${anchor}` } : { path })
+  void router.push(path)
 }
 
 function go(hit?: SearchHit) {
   if (!hit) return
   rememberSearch()
-  openDoc(hit.doc.path, hit.section?.anchor || undefined)
+  // Always land on the page itself, never jump to a section hash.
+  openDoc(hit.doc.path)
 }
 
 function move(delta: number) {

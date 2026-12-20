@@ -1,9 +1,6 @@
 <script setup lang="ts">
 import { englishOnly, showNoteOnly, showToolsOnly } from '../logics'
 
-const inactiveStyle = 'opacity-35 hover:opacity-70 hover:color-red'
-const activeStyle = 'opacity-100'
-
 const route = useRoute()
 
 function toggleShowNote() {
@@ -19,35 +16,35 @@ function toggleShowTools() {
 
 <template>
   <div class="prose m-auto mb-8 select-none animate-none! op100!">
-    <button flex="~ gap1" items-center mb2 op60 text-sm @click="englishOnly = !englishOnly">
+    <button class="subnav-filter" @click="englishOnly = !englishOnly">
       <div :i="englishOnly ? 'carbon-checkbox-checked' : 'carbon-checkbox'" />
       English Only
     </button>
 
-    <button flex="~ gap1" items-center mb2 op60 text-sm @click="toggleShowNote">
+    <button class="subnav-filter" @click="toggleShowNote">
       <div :i="showNoteOnly ? 'carbon-checkbox-checked' : 'carbon-checkbox'" />
       Show Only Notes/仅展示笔记
     </button>
 
-    <button flex="~ gap1" items-center mb2 op60 text-sm @click="toggleShowTools">
+    <button class="subnav-filter" @click="toggleShowTools">
       <div :i="showToolsOnly ? 'carbon-checkbox-checked' : 'carbon-checkbox'" />
       Show Only Tools/仅展示工具
     </button>
 
-    <div mb-0 flex="~ col gap-1 sm:row sm:gap-3 wrap" text-3xl>
-      <NuxtLink to="/posts" class="!border-none" :class="route.path === `/posts` ? activeStyle : inactiveStyle">
+    <div class="subnav-links" mb-0 flex="~ col gap-1 sm:row sm:gap-3 wrap" text-3xl>
+      <NuxtLink to="/posts" class="subnav-link !border-none" :class="route.path === `/posts` ? 'is-active' : ''">
         Blogs/博客
       </NuxtLink>
-      <NuxtLink to="/projects" class="!border-none" :class="route.path === `/projects` ? activeStyle : inactiveStyle">
+      <NuxtLink to="/projects" class="subnav-link !border-none" :class="route.path === `/projects` ? 'is-active' : ''">
         Tools/工具合集
       </NuxtLink>
-      <NuxtLink to="/lpd" class="!border-none" :class="route.path === `/lpd` ? activeStyle : inactiveStyle">
+      <NuxtLink to="/lpd" class="subnav-link !border-none" :class="route.path === `/lpd` ? 'is-active' : ''">
         <span class="gradient-text">Launchpad</span>
       </NuxtLink>
-      <NuxtLink to="/games" class="!border-none" :class="route.path === `/games` ? activeStyle : inactiveStyle">
+      <NuxtLink to="/games" class="subnav-link !border-none" :class="route.path === `/games` ? 'is-active' : ''">
         Game History/游戏历程
       </NuxtLink>
-      <NuxtLink to="/waifus" class="!border-none" :class="route.path === `/waifus` ? activeStyle : inactiveStyle">
+      <NuxtLink to="/waifus" class="subnav-link !border-none" :class="route.path === `/waifus` ? 'is-active' : ''">
         Waifus/老婆列表
       </NuxtLink>
     </div>
@@ -57,7 +54,13 @@ function toggleShowTools() {
 <style scoped>
 /* gradient text */
 .gradient-text {
-  background: linear-gradient(120deg, #ffa5cb, #aa85ff);
+  background: linear-gradient(120deg, #ef1889, #fd6bfe 55%, #83104f);
+  color: transparent;
+  background-clip: text;
+}
+
+:global(html.dark .gradient-text) {
+  background: linear-gradient(120deg, #fd6bfe, #ff3fb4 50%, #fff1fb);
   color: transparent;
   background-clip: text;
 }

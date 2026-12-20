@@ -19,7 +19,7 @@ WSL: Windows Subsystem for Linux (适用于 Linux 的 Windows 子系统)
 
 2.打开“启用或关闭Windows功能”，滚动列表，找到“适用于 Linux 的 Windows 子系统”并勾选。
 
-![wsl](/images/posts/archwsl/wsl1.png)
+![wsl](/images/posts/archwsl/wsl1.webp)
 
 这会安装并默认指定wsl1版本
 

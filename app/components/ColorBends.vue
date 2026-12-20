@@ -230,7 +230,9 @@ function resize() {
   const container = containerRef.value
   const canvas = gl?.canvas as HTMLCanvasElement | undefined
   if (!container || !gl || !canvas) return
-  const dpr = Math.min(window.devicePixelRatio || 1, 2)
+  // Full-screen soft gradient: 1.5x is visually indistinguishable from 2x and
+  // cuts fragment work on HiDPI screens by ~44%.
+  const dpr = Math.min(window.devicePixelRatio || 1, 1.5)
   const w = container.clientWidth || 1
   const h = container.clientHeight || 1
   canvas.width = Math.round(w * dpr)

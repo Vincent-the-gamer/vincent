@@ -470,13 +470,13 @@ async function run() {
 
 <style scoped>
 .jev {
-  --card: #ffffff;
-  --card-2: #f5f5f6;
-  --line: #0000001a;
-  --text: #1a1a1a;
-  --muted: #6b7280;
-  --accent: #6d5efc;
-  --accent-soft: #6d5efc22;
+  --card: var(--c-surface-solid, #ffffff);
+  --card-2: color-mix(in srgb, var(--c-accent, #ef1889) 8%, var(--c-surface-solid, #ffffff));
+  --line: var(--c-border-soft, #0000001a);
+  --text: var(--c-ink, #1a1a1a);
+  --muted: var(--c-muted, #6b7280);
+  --accent: var(--c-accent, #ef1889);
+  --accent-soft: var(--c-accent-soft, #ef188922);
   --danger: #e11d48;
   --ok: #16a34a;
 
@@ -486,13 +486,13 @@ async function run() {
 }
 
 .dark .jev {
-  --card: #121214;
-  --card-2: #1b1b1e;
-  --line: #ffffff1f;
-  --text: #ececec;
-  --muted: #9aa0a6;
-  --accent: #8b7dff;
-  --accent-soft: #8b7dff2b;
+  --card: var(--c-surface-solid, #121214);
+  --card-2: color-mix(in srgb, var(--c-accent, #ff3fb4) 12%, #140312);
+  --line: var(--c-border-soft, #ffffff1f);
+  --text: var(--c-ink, #ececec);
+  --muted: var(--c-muted, #9aa0a6);
+  --accent: var(--c-accent, #ff3fb4);
+  --accent-soft: var(--c-accent-soft, #ff3fb42b);
 }
 
 .intro {
@@ -763,7 +763,7 @@ async function run() {
   padding: 0.65rem 1rem;
   border: none;
   border-radius: 11px;
-  background: linear-gradient(120deg, #7b5cff, #ff5ca8);
+  background: linear-gradient(120deg, var(--c-accent), var(--c-accent-2));
   color: #fff;
   font-size: 0.95rem;
   font-weight: 600;
@@ -933,7 +933,7 @@ async function run() {
 }
 
 .bar.on .bar-fill {
-  background: linear-gradient(90deg, #7b5cff, #ff5ca8);
+  background: linear-gradient(90deg, var(--c-accent), var(--c-accent-2));
 }
 
 .metrics {
@@ -1049,13 +1049,13 @@ async function run() {
 }
 
 .chip-type.t-choice {
-  color: #7b5cff;
-  background: #7b5cff1f;
+  color: var(--c-accent);
+  background: var(--c-accent-soft);
 }
 
 .chip-type.t-noul {
-  color: #0ea5e9;
-  background: #0ea5e91f;
+  color: var(--c-accent-2);
+  background: color-mix(in srgb, var(--c-accent-2) 14%, transparent);
 }
 
 .chip-type.t-score {

@@ -81,18 +81,7 @@ function getGroupName(p: Post) {
           '--enter-step': '60ms',
         }"
       >
-        <span
-          text-8em
-          color-transparent
-          absolute
-          left--3rem
-          top--2rem
-          font-bold
-          text-stroke-2
-          text-stroke-hex-aaa
-          op20
-          >{{ getGroupName(route) }}</span
-        >
+        <span class="year-watermark text-8em absolute left--3rem top--2rem font-bold">{{ getGroupName(route) }}</span>
       </div>
       <div
         class="slide-enter"
@@ -121,39 +110,25 @@ function getGroupName(p: Post) {
               <template v-if="route.lang === 'zh'">
                 <span
                   v-if="route.type === 'note'"
-                  align-middle
-                  flex-none
-                  class="text-xs bg-zinc:55 text-black dark:text-white rounded px-1 py-0.5 ml--12 mr2 my-auto hidden md:block"
+                  class="post-badge post-badge--note post-badge-desktop ml--12 mr2 my-auto"
                   >中文/笔记</span
                 >
                 <span
                   v-else-if="route.type === 'tool'"
-                  align-middle
-                  flex-none
-                  class="text-xs bg-zinc:55 text-black dark:text-white rounded px-1 py-0.5 ml--12 mr2 my-auto hidden md:block"
+                  class="post-badge post-badge--tool post-badge-desktop ml--12 mr2 my-auto"
                   >中文/工具</span
                 >
-                <span
-                  v-else
-                  align-middle
-                  flex-none
-                  class="text-xs bg-zinc:55 text-black dark:text-white rounded px-1 py-0.5 ml--12 mr2 my-auto hidden md:block"
-                  >中文</span
-                >
+                <span v-else class="post-badge post-badge-desktop ml--12 mr2 my-auto">中文</span>
               </template>
               <template v-else>
                 <span
                   v-if="route.type === 'note'"
-                  align-middle
-                  flex-none
-                  class="text-xs bg-zinc:55 text-black dark:text-white rounded px-1 py-0.5 ml--12 mr2 my-auto hidden md:block"
+                  class="post-badge post-badge--note post-badge-desktop ml--12 mr2 my-auto"
                   >Note</span
                 >
                 <span
                   v-else-if="route.type === 'tool'"
-                  align-middle
-                  flex-none
-                  class="text-xs bg-zinc:55 text-black dark:text-white rounded px-1 py-0.5 ml--12 mr2 my-auto hidden md:block"
+                  class="post-badge post-badge--tool post-badge-desktop ml--12 mr2 my-auto"
                   >Tool</span
                 >
               </template>
@@ -201,29 +176,13 @@ function getGroupName(p: Post) {
               >
               <span v-if="route.place" text-sm op40 ws-nowrap md:hidden>· {{ route.place }}</span>
               <template v-if="route.lang === 'zh'">
-                <span
-                  v-if="route.type === 'note'"
-                  align-middle
-                  flex-none
-                  class="text-xs bg-zinc:15 text-zinc6 dark:text-zinc4 rounded px-1 py-0.5 my-auto md:hidden"
+                <span v-if="route.type === 'note'" class="post-badge post-badge--note post-badge-mobile"
                   >中文/笔记</span
                 >
-                <span
-                  v-else
-                  align-middle
-                  flex-none
-                  class="text-xs bg-zinc:15 text-zinc6 dark:text-zinc4 rounded px-1 py-0.5 my-auto md:hidden"
-                  >中文</span
-                >
+                <span v-else class="post-badge post-badge-mobile">中文</span>
               </template>
               <template v-else>
-                <span
-                  v-if="route.type === 'note'"
-                  align-middle
-                  flex-none
-                  class="text-xs bg-zinc:15 text-zinc6 dark:text-zinc4 rounded px-1 py-0.5 my-auto md:hidden"
-                  >Note</span
-                >
+                <span v-if="route.type === 'note'" class="post-badge post-badge--note post-badge-mobile">Note</span>
               </template>
             </div>
           </li>
