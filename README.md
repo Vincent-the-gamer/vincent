@@ -4,7 +4,7 @@
 
 <h1 align="center">vincent</h1>
 
-<p align="center">My personal website.</p>
+<p align="center">My personal website, built with Nuxt 4.</p>
 
 <br>
 
@@ -13,48 +13,20 @@
 - https://vince-me.netlify.app/
 - https://vincentthegamer.dpdns.org/
 
-# Router Mode
+# Development
 
-## Web History + SSG (Default)
-
-```typescript
-export const createApp = ViteSSG(
-  App,
-  {
-    routes,
-  },
-  ({ router, app, isClient }) => {
-    ....
-  },
-)
+```shell
+bun install
+bun run dev
 ```
 
-then
+# Build (Static SSG)
 
 ```shell
 bun run build
 ```
 
-## Web Hash History + SPA
-
-```typescript
-export const createApp = ViteSSG(
-  App,
-  {
-    routes,
-    history: createWebHashHistory()
-  },
-  ({ router, app, isClient }) => {
-    ....
-  },
-)
-```
-
-then
-
-```shell
-bun run spa-build
-```
+Prerendered output is written to `.output/public` (`bun run preview` serves it locally).
 
 # License
 
