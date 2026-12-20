@@ -5,13 +5,17 @@
   "workspaces": {
     ".": {
       "entry": [
-        "pages/**/*.{md,vue}",
+        "app/components/**/*.vue",
+        "app/logics/**/*.ts",
+        "app/plugins/*.ts",
+        "app/pages/**/*.{md,vue}",
+        "modules/**/*.ts",
         "scripts/**/*.ts",
-        "taze.config.ts",
-        "src/components/{MermaidBlock,Ruby,Typewriter,WrapperDemo,WrapperPost}.vue"
+        "shared/**/*.ts",
+        "taze.config.ts"
       ],
-      "project": ["src/**/*.{ts,vue}", "pages/**/*.{md,vue}", "scripts/**/*.ts", "*.config.{js,ts}"],
-      "ignoreDependencies": ["@unhead/vue", "pages-generated", "@types/markdown-it", "@typescript/native"]
+      "project": ["app/**/*.{ts,vue,md}", "modules/**/*.ts", "scripts/**/*.ts", "shared/**/*.ts", "*.config.ts"],
+      "ignoreDependencies": ["@iconify/json", "@nuxt/schema"]
     }
   }
 }

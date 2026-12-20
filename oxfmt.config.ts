@@ -23,5 +23,5 @@ export default defineConfig({
   },
 
   sortPackageJson: true,
-  ignorePatterns: ['dist', 'node_modules'],
+  ignorePatterns: ['dist', '.output', '.nuxt', 'node_modules'],
 })
