@@ -6,7 +6,7 @@ art: dots
 type: note
 ---
 
-## 现象 
+## 现象
 
 1. 之前设置过时钟样式，重新开机后锁屏界面没有显示所选的时钟样式。
 2. 开机后的登录界面没有显示自定义桌面壁纸，而是显示系统默认壁纸。
@@ -20,10 +20,10 @@ type: note
 
 macOS 把登录/锁屏时钟样式保存了两份：
 
-| 配置文件 | `ClockFontIdentifier` | `ClockFontWeight` | 说明 |
-|---|---|---|---|
-| `~/Library/Preferences/com.apple.loginwindow.plist` | `rail` | 400 | 当前用户配置，12-19 17:49 写入 |
-| `/Library/Preferences/com.apple.loginwindow.plist` | `stencil` | 410 | 系统级配置，12-20 12:28 开机后生成 |
+| 配置文件                                            | `ClockFontIdentifier` | `ClockFontWeight` | 说明                               |
+| --------------------------------------------------- | --------------------- | ----------------- | ---------------------------------- |
+| `~/Library/Preferences/com.apple.loginwindow.plist` | `rail`                | 400               | 当前用户配置，12-19 17:49 写入     |
+| `/Library/Preferences/com.apple.loginwindow.plist`  | `stencil`             | 410               | 系统级配置，12-20 12:28 开机后生成 |
 
 锁屏与登录界面读取的是系统级配置。修改时钟外观时，系统需要管理员授权才能更新系统级 plist；但日志显示授权未完成：
 
