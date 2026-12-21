@@ -27,7 +27,7 @@ macOS版客户端默认内置了jre，故无需依赖额外的JRE/JDK。mac端�
 
 对于macOS，如果打开客户端提示`请移动到废纸篓`
 
-![xattr](/images/posts/burp-suite/xattr.png)
+![xattr](/images/posts/burp-suite/xattr.webp)
 
 则运行：
 
@@ -45,7 +45,7 @@ sudo xattr -rd com.apple.quarantine "/Applications/Burp Suite Professional.app"
 
 **接下来这步非常关键**：使用学习器运行BurpSuite。
 
-![xuexi](/images/posts/burp-suite/xuexi.png)
+![xuexi](/images/posts/burp-suite/xuexi.webp)
 
 补丁中有一个Loader Command的输入框，将下面的命令复制到框中，点Run，它会打开Burp。
 
@@ -62,7 +62,7 @@ sudo xattr -rd com.apple.quarantine "/Applications/Burp Suite Professional.app"
 
 之后，点击**Manual Activation**，在Keygen填入Request码，然后复制Response码到Burp，点击验证即可完成「学习」流程。
 
-![activate](/images/posts/burp-suite/activate.jpg)
+![activate](/images/posts/burp-suite/activate.webp)
 
 学习完毕后，macOS版修改`/Applications/Burp Suite Professional.app/Contents/vmoptions.txt`，Win版应该也要改相同的jre配置，但是我没有去研究是哪个文件。
 
@@ -100,7 +100,7 @@ Burp内置了Chromium，但是不建议使用，有的网站无法正常打开
 
 如果流量要走Clash系统代理，那么需要在Burp中配置Socks代理：
 
-![socks](/images/posts/burp-suite/socks.png)
+![socks](/images/posts/burp-suite/socks.webp)
 
 这样也能抓海外流量包啦～
 

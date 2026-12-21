@@ -19,13 +19,13 @@ function linkHref(link: string) {
   <div flex="~ justify-center items-center" flex-wrap>
     <div
       v-for="waifu of props.waifus"
-      class="card"
+      class="card waifu-card"
       flex="~ col justify-center items-center"
       @click="linkHref(waifu.moegirlLink)"
     >
       <!-- Waifu avatar -->
       <div w-25 h-25>
-        <img :src="waifu.avatar" b-rd-full pointer-events-none />
+        <img :src="waifu.avatar" :alt="waifu.name" width="360" height="360" b-rd-full pointer-events-none />
       </div>
       <!-- Waifu name -->
       <h2>{{ waifu.name }}</h2>
@@ -56,6 +56,17 @@ h2 {
 }
 
 .card:hover h2 {
-  color: violet;
+  color: var(--c-accent);
+}
+
+@media (max-width: 600px) {
+  .card {
+    width: 50%;
+    padding: 12px;
+  }
+
+  h2 {
+    font-size: 16px;
+  }
 }
 </style>

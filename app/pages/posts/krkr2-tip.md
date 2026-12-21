@@ -17,16 +17,16 @@ art: dots
 
 Krkr模拟器默认状态下有个白边，导致Galgame的底部菜单被挡住了 ~~(生草)~~，长这样式的：
 
-![baibian](/images/posts/galgame/baibian.jpg)
+![baibian](/images/posts/galgame/baibian.webp)
 
 所以，需要在**全局设置**里勾选一个选项：
 
-![quanju](/images/posts/galgame/quanju.jpg)
+![quanju](/images/posts/galgame/quanju.webp)
 
 勾选：`隐藏系统键（需重启软件）` 这一个选项：
 
-![xitong](/images/posts/galgame/xitong.jpg)
+![xitong](/images/posts/galgame/xitong.webp)
 
 然后重启Krkr2模拟器即可，可以看到底部白边没了，菜单正常显示，也可以正常点击。
 
-![zhengchang](/images/posts/galgame/zhengchang.jpg)
+![zhengchang](/images/posts/galgame/zhengchang.webp)

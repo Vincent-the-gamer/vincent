@@ -1,9 +1,71 @@
+/* ---------------------------------------------------------------------------
+ * Theme tokens — Catherine: Full Body inspired pink / ink / paper palette.
+ * Light: candy-pink paper with ink-black edges and hot-pink accents.
+ * Dark: near-black plum with neon pink accents and light pink text.
+ * ------------------------------------------------------------------------- */
 :root {
-  /* Slightly off-white so the ambient background reads as warm, not a bare canvas. */
-  --c-bg: #fbfbfd;
-  --c-scrollbar: #e9e9ef;
-  --c-scrollbar-hover: #b9b9c6;
-  --c-accent: #14b8a6;
+  color-scheme: light;
+
+  --c-bg: #fff3fa;
+  --c-bg-2: #ffe1f3;
+  --c-surface: rgb(255 250 253 / 0.86);
+  --c-surface-solid: #fff8fd;
+  --c-paper: #ffffff;
+
+  --c-ink: #17020f;
+  --c-fg: #3a1730;
+  --c-muted: #8b5a7a;
+
+  --c-accent: #ef1889;
+  --c-accent-2: #fd6bfe;
+  --c-accent-3: #83104f;
+  --c-accent-shadow: #ef1889;
+  --c-accent-soft: rgb(239 24 137 / 0.14);
+
+  --c-border: #17020f;
+  --c-border-soft: rgb(23 2 15 / 0.18);
+  --c-grid: rgb(239 24 137 / 0.1);
+
+  --c-scrollbar: #f8b7dd;
+  --c-scrollbar-hover: #ef1889;
+
+  /* Prose defaults (markdown.css overrides these per .prose). */
+  --fg-light: #a37b93;
+  --fg: #4a2440;
+  --fg-deep: #240a1b;
+  --fg-deeper: #17020f;
+}
+
+html.dark {
+  color-scheme: dark;
+
+  --c-bg: #080107;
+  --c-bg-2: #150317;
+  --c-surface: rgb(27 5 23 / 0.86);
+  --c-surface-solid: #140312;
+  --c-paper: #1a0417;
+
+  --c-ink: #fff1fb;
+  --c-fg: #ecd3e4;
+  --c-muted: #ba8ba9;
+
+  --c-accent: #ff3fb4;
+  --c-accent-2: #fd6bfe;
+  --c-accent-3: #ff9ddb;
+  --c-accent-shadow: #000000;
+  --c-accent-soft: rgb(255 63 180 / 0.18);
+
+  --c-border: #ff3fb4;
+  --c-border-soft: rgb(255 63 180 / 0.28);
+  --c-grid: rgb(253 107 254 / 0.13);
+
+  --c-scrollbar: #4a1236;
+  --c-scrollbar-hover: #ff3fb4;
+
+  --fg-light: #c297b3;
+  --fg: #ecd3e4;
+  --fg-deep: #fff0fa;
+  --fg-deeper: #ffffff;
 }
 
 html {
@@ -12,14 +74,11 @@ html {
   overflow-y: scroll;
 }
 
-html.dark {
-  /* Off-black with a faint cool tint instead of pure/near-black: a #000-ish
-       surface makes light glyphs halo and read as fuzzy, and the slight tint
-       keeps the dark palette in the same gray family as the light surface. */
-  --c-bg: #0a0b0e;
-  --c-scrollbar: #1c1e22;
-  --c-scrollbar-hover: #303338;
-  --c-accent: #2dd4bf;
+body {
+  /* Keep transparent so the fixed ArtBackground shader and particle layers
+     (z-index -2 / -1) show through the canvas. */
+  background-color: transparent;
+  color: var(--c-fg);
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -29,7 +88,8 @@ html.dark {
 }
 
 ::selection {
-  background: color-mix(in srgb, var(--c-accent) 28%, transparent);
+  background: color-mix(in srgb, var(--c-accent) 35%, transparent);
+  color: var(--c-ink);
 }
 
 /* Visible, consistent keyboard focus everywhere. */
@@ -92,10 +152,10 @@ p {
 }
 
 ::-webkit-scrollbar {
-  width: 6px;
+  width: 8px;
 }
 ::-webkit-scrollbar:horizontal {
-  height: 6px;
+  height: 8px;
 }
 ::-webkit-scrollbar-track,
 ::-webkit-scrollbar-corner {
@@ -105,6 +165,7 @@ p {
 ::-webkit-scrollbar-thumb {
   background: var(--c-scrollbar);
   border-radius: 10px;
+  border: 2px solid var(--c-bg);
 }
 ::-webkit-scrollbar-thumb:hover {
   background: var(--c-scrollbar-hover);
@@ -132,7 +193,7 @@ html:not(.dark) [img-dark] {
 
 @keyframes slide-enter {
   0% {
-    transform: translateY(10px);
+    transform: translateY(14px);
     opacity: 0;
   }
 
@@ -149,7 +210,7 @@ html:not(.dark) [img-dark] {
     --enter-stage: 0;
     --enter-step: 90ms;
     --enter-initial: 0ms;
-    animation: slide-enter 1s both 1;
+    animation: slide-enter 0.9s cubic-bezier(0.22, 1, 0.36, 1) both 1;
     animation-delay: calc(var(--enter-initial) + var(--enter-stage) * var(--enter-step));
   }
 
@@ -236,19 +297,13 @@ html:not(.dark) [img-dark] {
 /* Overrides Floating Vue */
 .v-popper--theme-dropdown .v-popper__inner,
 .v-popper--theme-tooltip .v-popper__inner {
-  --at-apply: bg-base color-base text-base rounded border border-base shadow;
-  box-shadow: 0 6px 30px #0000001a;
+  --at-apply: bg-base color-base text-base rounded border border-base;
+  box-shadow: 4px 4px 0 var(--c-accent);
 }
 
 .v-popper--theme-tooltip .v-popper__arrow-inner,
 .v-popper--theme-dropdown .v-popper__arrow-inner {
-  visibility: visible;
-  --at-apply: border-white dark-border-black;
-}
-
-.v-popper--theme-tooltip .v-popper__arrow-outer,
-.v-popper--theme-dropdown .v-popper__arrow-outer {
-  --at-apply: border-base;
+  visibility: hidden;
 }
 
 .v-popper--theme-tooltip.v-popper--shown,
@@ -265,4 +320,87 @@ html:not(.dark) [img-dark] {
 .fade-enter-from,
 .fade-leave-to {
   opacity: 0;
+}
+
+/* ---------------------------------------------------------------------------
+ * 3D page transitions + heart-flash sweep
+ * ------------------------------------------------------------------------- */
+.page-stage {
+  position: relative;
+}
+
+.page-3d-enter-active {
+  transition:
+    transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.38s ease,
+    filter 0.5s ease;
+}
+
+.page-3d-leave-active {
+  transition:
+    transform 0.28s cubic-bezier(0.55, 0, 0.8, 0.4),
+    opacity 0.22s ease,
+    filter 0.28s ease;
+}
+
+.page-3d-enter-from {
+  opacity: 0;
+  transform: perspective(1400px) translate3d(0, 26px, -140px) rotateX(9deg) rotateY(7deg) scale(0.975);
+  filter: blur(7px);
+}
+
+.page-3d-leave-to {
+  opacity: 0;
+  transform: perspective(1400px) translate3d(0, -18px, 90px) rotateX(-7deg) rotateY(-9deg) scale(0.97);
+  filter: blur(5px);
+}
+
+.page-flash {
+  position: fixed;
+  inset: -30% -20%;
+  z-index: 55;
+  pointer-events: none;
+  background:
+    radial-gradient(32% 55% at 32% 50%, color-mix(in srgb, var(--c-accent-2) 55%, transparent), transparent 70%),
+    linear-gradient(
+      115deg,
+      transparent 25%,
+      color-mix(in srgb, var(--c-accent) 58%, transparent) 44%,
+      color-mix(in srgb, var(--c-accent-2) 52%, transparent) 54%,
+      transparent 76%
+    );
+  opacity: 0;
+  transform: translateX(-90%) skewX(-16deg);
+  animation: page-flash-wipe 0.62s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes page-flash-wipe {
+  0% {
+    opacity: 0;
+    transform: translateX(-90%) skewX(-16deg);
+  }
+  28% {
+    opacity: 0.55;
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(90%) skewX(-16deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-3d-enter-active,
+  .page-3d-leave-active {
+    transition: opacity 0.01ms;
+  }
+
+  .page-3d-enter-from,
+  .page-3d-leave-to {
+    transform: none;
+    filter: none;
+  }
+
+  .page-flash {
+    display: none;
+  }
 }

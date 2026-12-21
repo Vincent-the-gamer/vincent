@@ -3,8 +3,6 @@ import type { GameHistory } from '~/types'
 import { scrollIntoView } from '~/logics/scrollIntoView'
 
 defineProps<{ games: GameHistory[] }>()
-
-const dark = useDark()
 </script>
 
 <template>
@@ -13,19 +11,22 @@ const dark = useDark()
       v-for="game of games"
       :id="game.id"
       :key="game.id"
-      class="border-rd-9px hover:cursor-pointer m-10px transition-all-500 p-15px border-1px border-solid border-gray hover:scale-102% hover:box-shadow-0-0-15px-gray"
-      :class="dark ? 'hover:bg-rgba-30-30-30-0.8' : 'hover:bg-rgba-240-240-240-0.8'"
+      class="game-card border-rd-9px hover:cursor-pointer m-10px p-15px border-1px border-solid border-gray"
     >
-      <span
-        class="border-0 m-0 position-relative top-5px left-5px font-size-16px"
-        :class="dark ? 'color-white' : 'color-black'"
-      >
+      <span class="border-0 m-0 position-relative top-5px left-5px font-size-16px">
         {{ game.date }}
       </span>
-      <h3 class="m-0 m-l-5px" :class="dark ? 'color-white' : 'color-black'">
+      <h3 class="m-0 m-l-5px">
         {{ game.name }}
       </h3>
-      <img v-if="game.image" :src="game.image" class="p-20px" />
+      <img
+        v-if="game.image"
+        :src="game.image"
+        class="game-image p-20px"
+        loading="lazy"
+        decoding="async"
+        fetchpriority="low"
+      />
     </div>
   </div>
   <div>

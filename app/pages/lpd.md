@@ -6,7 +6,7 @@ lpds:
   - id: 1
     name: Signal
     date: '2025-12-23'
-    image: /images/lpd/signal.jpg
+    image: /images/lpd/signal.webp
     link: /lpd-detail/1
     artist: Rezz/Grabbitz
     difficulty: 3.5
@@ -18,7 +18,7 @@ lpds:
   - id: 2
     name: The Baddest
     date: '2026-01-18'
-    image: /images/lpd/the-baddest.png
+    image: /images/lpd/the-baddest.webp
     link: /lpd-detail/2
     artist: K/DA
     difficulty: 7.5

@@ -18,14 +18,15 @@ export default defineNuxtConfig({
     '~/assets/styles/main.css',
     '~/assets/styles/prose.css',
     '~/assets/styles/markdown.css',
+    '~/assets/styles/theme.css',
   ],
   unocss: {
     shortcuts: [
       {
-        'bg-base': 'bg-white dark:bg-[#101014]',
-        'color-base': 'text-black dark:text-gray-100',
-        'border-base': 'border-[#8884]',
-        btn: 'px-4 py-1 rounded inline-block bg-teal-600 text-white cursor-pointer hover:bg-teal-700 active:scale-98 disabled:cursor-default disabled:bg-gray-600 disabled:opacity-50',
+        'bg-base': 'bg-[var(--c-surface)]',
+        'color-base': 'text-[var(--c-ink)]',
+        'border-base': 'border-[var(--c-border-soft)]',
+        btn: 'px-4 py-1 rounded inline-block bg-[var(--c-accent)] text-white cursor-pointer hover:bg-[var(--c-accent-2)] active:scale-98 disabled:cursor-default disabled:bg-gray-600 disabled:opacity-50',
       },
       [
         /^btn-(\w+)$/,
@@ -57,6 +58,8 @@ export default defineNuxtConfig({
         mono: 'DM Mono',
         condensed: 'Roboto Condensed',
         wisper: 'Bad Script',
+        display: 'Bangers',
+        hand: 'Permanent Marker',
       },
       processors: createLocalFontProcessor(),
     },
@@ -64,9 +67,10 @@ export default defineNuxtConfig({
     safelist: ['i-ri-menu-2-fill'],
   },
   app: {
+    pageTransition: { name: 'page-3d', mode: 'out-in' },
     head: {
       htmlAttrs: { lang: 'zh' },
-      bodyAttrs: { class: 'font-sans text-gray-700 dark:text-gray-200 relative' },
+      bodyAttrs: { class: 'font-sans relative' },
       title: '诡锋 Vincent',
       meta: [
         { name: 'author', content: 'Vincent-the-gamer' },

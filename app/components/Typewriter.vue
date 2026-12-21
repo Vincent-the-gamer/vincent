@@ -28,5 +28,5 @@ onUnmounted(() => {
 </script>
 
 <template>
-  <div ref="typedEl" inline-block />
+  <div ref="typedEl" class="typewriter" inline-block />
 </template>

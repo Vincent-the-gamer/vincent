@@ -115,53 +115,62 @@ onMounted(async () => {
 </script>
 
 <template>
-  <ClientOnly v-if="frontmatter.art">
-    <ArtPlum v-if="frontmatter.art === 'plum'" />
-    <ArtDots v-else-if="frontmatter.art === 'dots'" />
-  </ClientOnly>
-  <div v-if="frontmatter.display ?? frontmatter.title" class="prose m-auto mb-8" :class="[frontmatter.wrapperClass]">
-    <h1 class="mb-0 slide-enter-50">
-      {{ frontmatter.display ?? frontmatter.title }}
-    </h1>
-    <p v-if="frontmatter.date" class="opacity-50 !-mt-6 slide-enter-50">
-      {{ formatDate(frontmatter.date, false) }}
-      <span v-if="frontmatter.duration">· {{ frontmatter.duration }}</span>
-    </p>
-    <p v-if="frontmatter.place" class="mt--4!">
-      <span op50>at </span>
-      <a v-if="frontmatter.placeLink" :href="frontmatter.placeLink" target="_blank">
-        {{ frontmatter.place }}
-      </a>
-      <span v-else font-bold>
-        {{ frontmatter.place }}
-      </span>
-    </p>
-    <p v-if="frontmatter.subtitle" class="opacity-50 !-mt-6 italic slide-enter">
-      {{ frontmatter.subtitle }}
-    </p>
-    <div v-if="frontmatter.linkcopy === true" class="mt-4">
-      <CopyPostLink :lang="frontmatter.lang" />
-    </div>
-    <p v-if="frontmatter.draft" class="slide-enter" bg-orange-4:10 text-orange-4 border="l-3 orange-4" px4 py2>
-      This is a draft post, the content may be incomplete. Please check back later.
-    </p>
-    <ClientOnly v-if="frontmatter.lastModified">
-      <span m="0 auto relative" opacity-50>最后更新时间：{{ formatDateString(frontmatter.lastModified) }}</span>
+  <div class="post-page">
+    <ClientOnly v-if="frontmatter.art">
+      <ArtPlum v-if="frontmatter.art === 'plum'" />
+      <ArtDots v-else-if="frontmatter.art === 'dots'" />
     </ClientOnly>
-  </div>
-  <PostToc v-if="route.path.startsWith('/posts/') && frontmatter.toc !== false" :content="content" />
-  <article ref="content" :class="[frontmatter.tocAlwaysOn ? 'toc-always-on' : '', frontmatter.class]">
-    <slot />
-  </article>
-  <div v-if="route.path !== '/'" class="prose m-auto mt-8 mb-8 slide-enter animate-delay-500 print:hidden">
-    <br />
-    <template v-if="route.path !== '/'">
-      <span font-mono op50>> </span>
-      <NuxtLink
-        :to="route.path.split('/').slice(0, -1).join('/') || '/'"
-        class="font-mono op50 hover:op75"
-        v-text="'cd ..'"
-      />
-    </template>
+    <div
+      v-if="frontmatter.display ?? frontmatter.title"
+      class="post-header prose m-auto mb-8"
+      :class="[frontmatter.wrapperClass]"
+    >
+      <h1 class="mb-0 slide-enter-50">
+        {{ frontmatter.display ?? frontmatter.title }}
+      </h1>
+      <p v-if="frontmatter.date" class="post-date !-mt-6 slide-enter-50">
+        {{ formatDate(frontmatter.date, false) }}
+        <span v-if="frontmatter.duration">· {{ frontmatter.duration }}</span>
+      </p>
+      <p v-if="frontmatter.place" class="mt--4!">
+        <span op50>at </span>
+        <a v-if="frontmatter.placeLink" :href="frontmatter.placeLink" target="_blank">
+          {{ frontmatter.place }}
+        </a>
+        <span v-else font-bold>
+          {{ frontmatter.place }}
+        </span>
+      </p>
+      <p v-if="frontmatter.subtitle" class="opacity-50 !-mt-6 italic slide-enter">
+        {{ frontmatter.subtitle }}
+      </p>
+      <div v-if="frontmatter.linkcopy === true" class="mt-4">
+        <CopyPostLink :lang="frontmatter.lang" />
+      </div>
+      <p v-if="frontmatter.draft" class="slide-enter" bg-orange-4:10 text-orange-4 border="l-3 orange-4" px4 py2>
+        This is a draft post, the content may be incomplete. Please check back later.
+      </p>
+      <ClientOnly v-if="frontmatter.lastModified">
+        <span m="0 auto relative" opacity-50>最后更新时间：{{ formatDateString(frontmatter.lastModified) }}</span>
+      </ClientOnly>
+    </div>
+    <PostToc v-if="route.path.startsWith('/posts/') && frontmatter.toc !== false" :content="content" />
+    <article ref="content" :class="[frontmatter.tocAlwaysOn ? 'toc-always-on' : '', frontmatter.class]">
+      <slot />
+    </article>
+    <div
+      v-if="route.path !== '/'"
+      class="post-footer prose m-auto mt-8 mb-8 slide-enter animate-delay-500 print:hidden"
+    >
+      <br />
+      <template v-if="route.path !== '/'">
+        <span font-mono op50>> </span>
+        <NuxtLink
+          :to="route.path.split('/').slice(0, -1).join('/') || '/'"
+          class="font-mono op50 hover:op75"
+          v-text="'cd ..'"
+        />
+      </template>
+    </div>
   </div>
 </template>

@@ -5,9 +5,9 @@
 // bulges away from the cursor with a soft glow. Fixed at z-index -1 so the
 // global ArtBackground shader shows through its transparent canvas.
 //
-// The palette flips with the theme: bright lime dots and a lime cursor glow on
-// the dark canvas, deeper green dots and a deep-green glow on the warm
-// off-white light canvas (DotField resolves the *Light props via useDark).
+// The palette flips with the theme: neon pink dots and a magenta cursor glow
+// on the dark canvas, deep rose dots and a hot-pink glow on the light canvas
+// (DotField resolves the *Light props via useDark).
 </script>
 
 <template>
@@ -22,12 +22,12 @@
       :sparkle="true"
       :wave-amplitude="0"
       bulge-only
-      gradient-from="#7cff67"
-      gradient-to="#A0FFBC"
-      glow-color="#00ff9e"
-      gradient-from-light="#15803d"
-      gradient-to-light="#22c55e"
-      glow-color-light="#00ff9e"
+      gradient-from="#ff7bd5"
+      gradient-to="#fd6bfe"
+      glow-color="#ff2fb4"
+      gradient-from-light="#b0166f"
+      gradient-to-light="#ef1889"
+      glow-color-light="#ef4fa8"
     />
   </div>
 </template>

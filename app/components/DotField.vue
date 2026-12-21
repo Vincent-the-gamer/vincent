@@ -59,8 +59,9 @@ const glowId = `dot-field-glow-${Math.random().toString(36).slice(2, 9)}`
 
 // Theme-aware palette. The base props are tuned for the near-black dark canvas;
 // the *Light variants replace them on the warm off-white light canvas so the
-// dots keep their contrast instead of washing out.
-const dark = useDark()
+// dots keep their contrast instead of washing out. Shares the same `isDark`
+// instance as the theme toggle so it reacts immediately.
+import { isDark as dark } from '~/logics'
 
 const themeGradientFrom = computed(() => (dark.value ? props.gradientFrom : props.gradientFromLight))
 
@@ -92,6 +93,9 @@ let raf = 0
 let resizeTimer: ReturnType<typeof setTimeout>
 let speedInterval: ReturnType<typeof setInterval>
 let frameCount = 0
+let lastTick = 0
+let onResize: (() => void) | null = null
+let onMouseMove: ((e: MouseEvent) => void) | null = null
 
 function buildDots(w: number, h: number) {
   const step = props.dotRadius + props.dotSpacing
@@ -152,7 +156,9 @@ function setupCanvas() {
 
   if (!ctx) return
 
-  const dpr = Math.min(window.devicePixelRatio || 1, 2)
+  // Soft particle glow doesn't need full retina density; capping saves a lot
+  // of fill-rate on large displays.
+  const dpr = Math.min(window.devicePixelRatio || 1, 1.5)
 
   function doResize() {
     if (!root.value || !canvas.value || !ctx) return
@@ -186,13 +192,22 @@ function setupCanvas() {
     resizeTimer = setTimeout(doResize, 100)
   }
 
-  function onMouseMove(e: MouseEvent) {
+  const handleMouseMove = (e: MouseEvent) => {
     mouse.x = e.pageX - size.offsetX
     mouse.y = e.pageY - size.offsetY
   }
+  onMouseMove = handleMouseMove
 
-  function tick() {
+  function tick(now: number) {
     if (!ctx) return
+
+    // Drop to ~30fps while the pointer is idle; keep full rate around motion.
+    const interval = engagement > 0.02 ? 16 : 33
+    if (now - lastTick < interval) {
+      raf = requestAnimationFrame(tick)
+      return
+    }
+    lastTick = now
 
     frameCount++
 
@@ -307,9 +322,10 @@ function setupCanvas() {
 
   doResize()
 
+  onResize = resize
   window.addEventListener('resize', resize)
 
-  window.addEventListener('mousemove', onMouseMove, {
+  window.addEventListener('mousemove', handleMouseMove, {
     passive: true,
   })
 
@@ -325,9 +341,15 @@ function cleanup() {
 
   clearTimeout(resizeTimer)
 
-  window.removeEventListener('resize', () => {})
+  if (onResize) {
+    window.removeEventListener('resize', onResize)
+    onResize = null
+  }
 
-  window.removeEventListener('mousemove', () => {})
+  if (onMouseMove) {
+    window.removeEventListener('mousemove', onMouseMove)
+    onMouseMove = null
+  }
 }
 
 watch(

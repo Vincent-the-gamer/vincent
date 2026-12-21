@@ -120,11 +120,11 @@ Mesh组网的目的是：使该路由器**作为中继节点加入主网络的�
 
 小米路由器的Mesh组网设置非常简单：只需要在`上网设置 -> 工作模式切换`中修改工作模式即可。
 
-![mesh1](/images/posts/miwifi/mesh1.jpg)
+![mesh1](/images/posts/miwifi/mesh1.webp)
 
 根据您的实际需求，选择`无线中继工作模式`或`有线中继工作模式`。
 
-![mesh2](/images/posts/miwifi/mesh2.jpg)
+![mesh2](/images/posts/miwifi/mesh2.webp)
 
 其中，**无线中继**是通过连接现有Wi-fi信号，通过无线网形式加入中继节点，此时路由器会**扩展原有Wi-fi信号，而不会创建一个新的信号**而**有线中继**则是通过有线网络作为中继，此时路由器**拥有独立的Wi-fi信号，不过连接该Wi-fi的设备将与主网络在同一网段内**。
 
