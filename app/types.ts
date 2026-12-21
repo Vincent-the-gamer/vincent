@@ -20,6 +20,8 @@ export interface GameHistory {
   name: string
   date: string
   image?: string
+  width?: number
+  height?: number
   id: string
 }
 

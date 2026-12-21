@@ -71,13 +71,15 @@ export default function vincentModule(_options: unknown, nuxt: Nuxt) {
       const name = routePath === '/' ? 'index' : routePath.slice(1).replace(/\//g, '-')
       // Keep links to the old `*.html` URLs working through the SPA fallback.
       const alias = routePath === '/' ? ['/index.html'] : [`${routePath}.html`, `${routePath}/index.html`]
+      const meta: Record<string, unknown> = { frontmatter }
+      if (data.pageTransition !== undefined) meta.pageTransition = data.pageTransition
 
       pages.push({
         name,
         path: routePath,
         file,
         alias,
-        meta: { frontmatter },
+        meta,
       })
     }
 

@@ -22,6 +22,8 @@ defineProps<{ games: GameHistory[] }>()
       <img
         v-if="game.image"
         :src="game.image"
+        :width="game.width"
+        :height="game.height"
         class="game-image p-20px"
         loading="lazy"
         decoding="async"
