@@ -1005,16 +1005,16 @@ html body .search-overlay .search-recent:hover {
     background-color 0.25s ease !important;
 }
 
-/* Game cards contain dozens of huge screenshots: no 3D transforms, no
-   preserve-3d, no will-change — only cheap box-shadow/border hover styles. */
+/* Game cards contain dozens of screenshots: no 3D transforms, no
+   preserve-3d, no will-change — only cheap box-shadow/border hover styles.
+   Keep content-visibility off here: its intrinsic-size estimate does not
+   match lazy-loaded images, so the long list collapsed and jumped on scroll. */
 .game-card {
   border: 2px solid var(--c-border) !important;
   border-radius: 16px !important;
   background: var(--c-surface) !important;
   color: var(--c-fg);
   box-shadow: 4px 4px 0 var(--c-accent-shadow);
-  content-visibility: auto;
-  contain-intrinsic-size: auto 720px;
   transition:
     box-shadow 0.25s ease,
     border-color 0.25s ease,
@@ -1042,7 +1042,9 @@ html body .search-overlay .search-recent:hover {
 }
 
 .game-card .game-image {
-  content-visibility: auto;
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .lpd-card img,

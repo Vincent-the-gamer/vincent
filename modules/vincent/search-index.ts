@@ -45,6 +45,7 @@ const META_KEYS: Record<string, true> = {
   display: true,
   art: true,
   wrapperClass: true,
+  pageTransition: true,
   id: true,
 }
 
