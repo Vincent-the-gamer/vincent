@@ -26,8 +26,6 @@ bun run dev
 bun run build
 ```
 
-Prerendered output is written to `.output/public` (`bun run preview` serves it locally).
-
 # License
 
 Code is licensed under [MIT](./LICENSE).
