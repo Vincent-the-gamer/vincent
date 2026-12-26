@@ -5,7 +5,7 @@ interface PageFrontmatter {
   image?: string
 }
 
-const DEFAULT_TITLE = '诡锋 Vincent'
+const DEFAULT_TITLE = 'Vincent'
 
 const route = useRoute()
 const frontmatter = computed<PageFrontmatter>(() => (route.meta.frontmatter as PageFrontmatter | undefined) ?? {})
